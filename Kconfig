@@ -1,0 +1,10 @@
+config IG5A
+    bool "LS iG5A inverter driver"
+    help
+      Driver for LS iG5A inverters communicating over Modbus RTU.
+
+
+config IG5A_INIT_PRIORITY
+    int "iG5A driver initialization priority"
+    default 61
+    depends on IG5A

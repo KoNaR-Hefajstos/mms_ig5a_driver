@@ -1,0 +1,16 @@
+description: LS iG5A inverter using Modbus RTU over UART
+
+compatible: "ls,ig5a"
+
+include: base.yaml
+
+properties:
+  uart:
+    type: phandle
+    required: true
+    description: UART controller used to communicate with the inverter
+
+  slave-address:
+    type: int
+    required: true
+    description: Modbus RTU slave address of the inverter

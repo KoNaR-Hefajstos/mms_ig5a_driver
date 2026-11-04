@@ -1,0 +1,7 @@
+name: mms_ig5a_driver
+
+build:
+  cmake: .
+  kconfig: Kconfig
+  settings:
+    dts_root: .
