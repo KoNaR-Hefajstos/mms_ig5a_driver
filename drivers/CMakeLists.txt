@@ -1,3 +1,1 @@
 add_subdirectory_ifdef(CONFIG_MMS_IG5A_DRIVER inverter)
-
-add_subdirectory(inverter)
